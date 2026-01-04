@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISA.WebAPI", "MISA.WebAPI\MISA.WebAPI.csproj", "{0B09FAEA-DD67-4A0B-9421-6E3213D73BAB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISA.Core", "MISA.Core\MISA.Core.csproj", "{6214B4EE-F60A-4178-87FF-5227272E0E15}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISA.Infrastructure", "MISA.Infrastructure\MISA.Infrastructure.csproj", "{163A2B61-855A-4C0D-BBF1-7D0CB19AD8C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0B09FAEA-DD67-4A0B-9421-6E3213D73BAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B09FAEA-DD67-4A0B-9421-6E3213D73BAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B09FAEA-DD67-4A0B-9421-6E3213D73BAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B09FAEA-DD67-4A0B-9421-6E3213D73BAB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6214B4EE-F60A-4178-87FF-5227272E0E15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6214B4EE-F60A-4178-87FF-5227272E0E15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6214B4EE-F60A-4178-87FF-5227272E0E15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6214B4EE-F60A-4178-87FF-5227272E0E15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{163A2B61-855A-4C0D-BBF1-7D0CB19AD8C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{163A2B61-855A-4C0D-BBF1-7D0CB19AD8C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{163A2B61-855A-4C0D-BBF1-7D0CB19AD8C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{163A2B61-855A-4C0D-BBF1-7D0CB19AD8C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
